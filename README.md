@@ -11,6 +11,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 > **Note**: Items marked with 🔥 have >1000 stars, 🌟 >500 stars, and ✨ >100 stars. **Star counts are static and represent the numbers at the time the resource was recorded in this list.**
 
 ## Table of Contents
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 - [Official Resources](#official-resources)
 - [🤖 Agents & Orchestration](#-agents--orchestration)
